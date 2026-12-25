@@ -10,7 +10,7 @@ else to install.
 - The program is free to copy and change. The recording that comes with it is one past day, Saturday 12 December 2026, and
   is not live.
 - Live prices need an [OddsRelay][home] key. It is free for 14 days, with enough to run this racing board all day, every
-  day. After that, £49 a month covers it for your own use.
+  day. After that, £49 a month covers it for personal use.
 - Showing live prices to other people, in a group or on a website, needs [Enterprise][enterprise], from £750 a month.
 
 ## Play the recording
@@ -70,7 +70,7 @@ While it runs, anybody on your network can open the page. To keep it to this com
 
 ## Send the alerts
 
-Live alerts in a channel other people read need Enterprise.
+Sending live alerts to other people needs Enterprise.
 
 1. Put your webhook, or your bot and channel, in `.env`. The file says where to find them.
 2. In `settings.json`, set `sendTo` to `"discord"` or `"telegram"`.
@@ -143,15 +143,16 @@ minute, so a day can't cost more than 1,440 tokens. Plan for all of them on a bu
 with 50,000 tokens over 14 days. So does Starter, at £49 a month, with 50,000 tokens each month.
 
 Football costs more, and so do Ladbrokes, Coral, Tote and Fitzdares. These were the tokens for one look on 25 December
-2026, and what a day of looks at that price comes to. The football price moves a little through the day:
+2026, and what a day of looks at that price comes to. Both prices move a little through the day, and racing
+costs most before a big day such as Boxing Day:
 
 | Bookmakers | Racing, every minute | Ten Premier League matches, every 15 minutes |
 |---|---|---|
 | The eight it ships with | 1 a look, 1,440 a day | 12 a look, 1,152 a day |
-| With Fitzdares | 1 a look, 1,440 a day | 21 a look, 2,016 a day |
+| With Fitzdares | 1 or 2 a look, up to 2,880 a day | 21 a look, 2,016 a day |
 | With Ladbrokes, Coral or Tote | 2 a look, 2,880 a day | 29 a look, 2,784 a day |
-| With two of those three | 2 a look, 2,880 a day | 46 a look, 4,416 a day |
-| With all three | 3 a look, 4,320 a day | 63 a look, 6,048 a day |
+| With two of those three | 2 or 3 a look, up to 4,320 a day | 46 a look, 4,416 a day |
+| With all three | 3 or 4 a look, up to 5,760 a day | 63 a look, 6,048 a day |
 
 That is the match result alone. Goals make football cost about two and a half times as much, both teams to score about a
 quarter more, and a second league about twice as much.
