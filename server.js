@@ -314,7 +314,7 @@ export function liveFeed(settings, key, spentFile = file('spent.json')) {
 
   async function ask(path, query, etag) {
     const res = await fetch(`${API}${path}?${new URLSearchParams(query)}`, {
-      headers: { Authorization: `Bearer ${key}`, 'Accept-Encoding': 'gzip', ...(etag && { 'If-None-Match': etag }) }, // the API insists on gzip
+      headers: { Authorization: `Bearer ${key}`, 'User-Agent': 'oddsrelay-odds-board', 'Accept-Encoding': 'gzip', ...(etag && { 'If-None-Match': etag }) }, // the API insists on gzip
       signal: AbortSignal.timeout(30_000),
     });
     const cost = Number(res.headers.get('x-tokens-cost')) || 0;

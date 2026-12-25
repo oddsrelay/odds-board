@@ -215,6 +215,7 @@ test('it asks what a look costs, looks, and then asks only for what changed', as
     assert.equal(feed.spentToday(), 2, 'a 304 is free');
     const looks = asked.filter(a => a.url.pathname === '/v2/odds/raw');
     assert.deepEqual(looks.map(a => [a.url.searchParams.get('quote'), a.headers['If-None-Match']]), [['true', undefined], [null, undefined], ['true', undefined], [null, '"first"']]);
+    assert.ok(looks.every(a => a.headers['User-Agent'] === 'oddsrelay-odds-board')); // the API knows the board by its name
     assert.deepEqual(['sports', 'markets', 'bookmakers', 'eventIds'].map(name => looks[1].url.searchParams.get(name)), ['horse_racing', 'outright_winner', Object.keys(BOOKS).join(), 'r1']);
     assert.equal(feed.board('racing').events[0].markets[0].selections[0].prices.two, 6);
     assert.match(logged.join('\n'), /a look costs 2 tokens now\. A whole day of looks at everything here can cost 2880, and your limit is 3000$/m);
