@@ -368,7 +368,7 @@ test('a look asks for the next 50 races, and for nothing when it knows none of t
   });
   await pretend(api({ names: { six: 'Six Bet' } }), async asked => {
     await liveFeed(settings, KEY, spentFile()).look('racing');
-    assert.deepEqual(looks(asked), [], 'an empty list would mean every bookmaker there is, and cost far more');
+    assert.deepEqual(looks(asked), [], 'with no bookmaker to name there is nothing to ask for');
   });
 });
 
