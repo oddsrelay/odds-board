@@ -199,10 +199,9 @@ let you supply live prices to other businesses as data unless your order allows 
 
 ## Licence
 
-The recording (`recording/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Anybody may use,
-change and share that day's prices, as long as they name OddsRelay with a link. Attribution: OddsRelay
-(https://oddsrelay.io). The code (every other file) is under the MIT License. Both are in [LICENSE](LICENSE). The prices
-you read with your own key come under your OddsRelay plan.
+The recording (`recording/`) is licensed under [CC BY 4.0](recording/LICENSE). Anybody may use, change and share that
+day's prices, as long as they name OddsRelay with a link. Attribution: OddsRelay (https://oddsrelay.io). The code (every
+other file) is under the [MIT License](LICENSE). The prices you read with your own key come under your OddsRelay plan.
 
 [home]: https://oddsrelay.io/?utm_source=github&utm_medium=readme&utm_campaign=odds-board
 [enterprise]: https://oddsrelay.io/enterprise?utm_source=github&utm_medium=readme&utm_campaign=odds-board

@@ -1,17 +1,3 @@
-This repository holds data and code under two licences.
-
-DATA
-
-The data (the files in recording/) is licensed under the Creative Commons
-Attribution 4.0 International licence (CC BY 4.0):
-https://creativecommons.org/licenses/by/4.0/
-
-Attribution: OddsRelay (https://oddsrelay.io)
-
-CODE
-
-The code (every other file) is licensed under the MIT License:
-
 MIT License
 
 Copyright (c) 2026 OddsRelay
