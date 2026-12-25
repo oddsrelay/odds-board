@@ -1,0 +1,57 @@
+{
+  "name": "Your Name Here",
+  "colour": "#8a1538",
+  "theme": "auto",
+  "odds": "fractional",
+
+  "sports": ["racing"],
+  "bookmakers": ["bet365", "sky_bet", "paddy_power", "888sport", "betfred", "boylesports", "unibet", "10bet"],
+  "maxTokensADay": 1500,
+
+  "alerts": {
+    "sendTo": "nobody",
+    "movedByPercent": 25,
+    "atBookmakers": 2,
+    "longestPrice": 13,
+    "hoursBefore": 2,
+    "everyMinutes": 30
+  },
+
+  "age": "18+",
+  "terms": "",
+  "help": "https://www.gambleaware.org",
+
+  "region": "uk",
+  "timeZone": "Europe/London",
+  "sportDetails": {
+    "racing": {
+      "title": "Racing",
+      "events": "races",
+      "sport": "horse_racing",
+      "markets": { "outright_winner": "Winner" },
+      "lookEverySeconds": 60,
+      "hoursAhead": 36,
+      "courses": [
+        "Aintree", "Ascot", "Ayr", "Bangor", "Bath", "Beverley", "Brighton", "Carlisle", "Cartmel", "Catterick",
+        "Chelmsford City", "Cheltenham", "Chepstow", "Chester", "Doncaster", "Epsom", "Exeter", "Fakenham", "Ffos Las",
+        "Fontwell", "Goodwood", "Great Yarmouth", "Hamilton", "Haydock", "Hereford", "Hexham", "Huntingdon", "Kelso",
+        "Kempton", "Leicester", "Lingfield", "Ludlow", "Market Rasen", "Musselburgh", "Newbury", "Newcastle", "Newmarket",
+        "Newton Abbot", "Nottingham", "Perth", "Plumpton", "Pontefract", "Redcar", "Ripon", "Salisbury", "Sandown",
+        "Sedgefield", "Southwell", "Stratford", "Taunton", "Thirsk", "Uttoxeter", "Warwick", "Wetherby", "Wincanton",
+        "Windsor", "Wolverhampton", "Worcester", "York",
+        "Ballinrobe", "Bellewstown", "Clonmel", "Cork", "Curragh", "Down Royal", "Downpatrick", "Dundalk", "Fairyhouse",
+        "Galway", "Gowran", "Kilbeggan", "Killarney", "Laytown", "Leopardstown", "Limerick", "Listowel", "Naas", "Navan",
+        "Punchestown", "Roscommon", "Sligo", "Thurles", "Tipperary", "Tramore", "Wexford"
+      ]
+    },
+    "football": {
+      "title": "Football",
+      "events": "matches",
+      "sport": "soccer",
+      "competitions": { "soccer_english_premier_league": "Premier League" },
+      "markets": { "h2h": "Match result" },
+      "lookEverySeconds": 900,
+      "hoursAhead": 96
+    }
+  }
+}
