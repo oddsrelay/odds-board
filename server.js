@@ -359,8 +359,9 @@ export function liveFeed(settings, key, spentFile = file('spent.json')) {
         cursor = reply.cursor;
       } while (cursor);
     }
-    const listed = [...found.values()].filter(({ venue, commence_time }) => {
+    const listed = [...found.values()].filter(({ venue, commence_time, event_name }) => {
       if (!courses) return true;
+      if (event_name) return false; // not a race but a market on one, open for weeks or months before it
       // A few courses abroad come without a country, and Sandown is in Australia too, where it races in the British night
       const hour = new Date(commence_time).toLocaleString('en-GB', { timeZone: settings.timeZone, hour: '2-digit', hourCycle: 'h23' });
       const abroad = venue?.includes('('), ours = isOurs(venue ?? '', courses) && (abroad || Number(hour) >= 9);

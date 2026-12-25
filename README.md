@@ -192,7 +192,8 @@ The recording is free to show to anybody, as long as OddsRelay is named with a l
   BoyleSports. So a gap doesn't mean the bookmaker had no price.
 
 In Python, [arbitrage-betting-finder](https://github.com/oddsrelay/arbitrage-betting-finder) works out arbitrage, price drops and
-extra places on the same day.
+extra places on the same day. [uk-horse-racing-odds](https://github.com/oddsrelay/uk-horse-racing-odds) has that day's racing as
+CSV files, to open in Excel or pandas.
 
 ## Change it
 

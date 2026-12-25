@@ -348,7 +348,7 @@ test('the key is in no page, no reply and no log line, even when an error quotes
 });
 
 test('it shows the courses in the settings, soonest first, and nothing from abroad or an exchange', async () => {
-  const events = [['a', 'Ascot', 15], ['b', 'Ffos-las', 13], ['c', 'Sandown', 3], ['d', 'Ascot (AUS)', 14], ['e', 'Oi', 14]].map(([id, venue, hour]) => race({}, { id, venue, commence_time: tomorrowAt(hour) }));
+  const events = [['a', 'Ascot', 15], ['b', 'Ffos-las', 13], ['c', 'Sandown', 3], ['d', 'Ascot (AUS)', 14], ['e', 'Oi', 14], ['f', 'Ascot', 16, 'Ante-Post Gold Cup']].map(([id, venue, hour, event_name]) => race({}, { id, venue, event_name, commence_time: tomorrowAt(hour) }));
   const withSwap = { ...settings, bookmakers: ['one', 'swap'], sportDetails: { racing: { ...settings.sportDetails.racing, hoursAhead: 72 } } };
   await pretend(api({ events }), async (asked, logged) => {
     await liveFeed(withSwap, KEY, spentFile()).look('racing');
