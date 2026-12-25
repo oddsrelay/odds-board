@@ -190,6 +190,9 @@ The recording is free to show to anybody, as long as OddsRelay is named with a l
   Doncaster and one match. In football it has no goals or both-teams-to-score prices from Unibet, and few from
   BoyleSports. So a gap doesn't mean the bookmaker had no price.
 
+In Python, [arbitrage-betting-finder](https://github.com/oddsrelay/arbitrage-betting-finder) works out arbitrage, price drops and
+extra places on the same day.
+
 ## Change it
 
 `server.js` reads the prices, `page.js` draws the page and `alerts.js` finds the moves. The note at the top of `server.js`
