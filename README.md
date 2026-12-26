@@ -7,6 +7,8 @@ else to install.
 
 ![The board on the recorded Saturday](board.png)
 
+To see it before you install anything, [try it in your browser with your own name on it][try].
+
 - The program is free to copy and change. The recording that comes with it is one past day, Saturday 12 December 2026, and
   is not live.
 - Live prices need an [OddsRelay][home] key. It is free for 14 days, with enough to run this racing board all day, every
@@ -208,6 +210,7 @@ The recording (`recording/`) is licensed under [CC BY 4.0](recording/LICENSE). A
 day's prices, as long as they name OddsRelay with a link. Attribution: OddsRelay (https://oddsrelay.io). The code (every
 other file) is under the [MIT License](LICENSE). The prices you read with your own key come under your OddsRelay plan.
 
+[try]: https://oddsrelay.io/odds-board?utm_source=github&utm_medium=readme&utm_campaign=odds-board
 [home]: https://oddsrelay.io/?utm_source=github&utm_medium=readme&utm_campaign=odds-board
 [enterprise]: https://oddsrelay.io/enterprise?utm_source=github&utm_medium=readme&utm_campaign=odds-board
 [signup]: https://app.oddsrelay.io/signup?utm_source=github&utm_medium=readme&utm_campaign=odds-board
