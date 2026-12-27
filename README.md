@@ -196,6 +196,8 @@ The recording is free to show to anybody, as long as OddsRelay is named with a l
 In Python, [arbitrage-betting-finder](https://github.com/oddsrelay/arbitrage-betting-finder) works out arbitrage, price drops and
 extra places on the same day. [uk-horse-racing-odds](https://github.com/oddsrelay/uk-horse-racing-odds) has that day's racing as
 CSV files, to open in Excel or pandas.
+[odds-price-alerts](https://github.com/oddsrelay/odds-price-alerts) is for one person: it tells you when a horse you name
+reaches your price.
 
 ## Change it
 
